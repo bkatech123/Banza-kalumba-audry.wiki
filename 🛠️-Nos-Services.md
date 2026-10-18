@@ -1,134 +1,108 @@
-# 🛠️ Nos Services
+# 👋 Bonjour, je suis Audrey Banza Kalumba
 
-BKATECH propose des solutions informatiques complètes pour les professionnels, entreprises et particuliers à Kolwezi et partout en RDC.
+### 🖥️ Informaticien Généraliste | Admin Systèmes & Réseaux | Développeur Web
 
----
-
-## 1. 💻 Développement Web
-
-Création de sites web professionnels, modernes et adaptés aux mobiles.
-
-### Ce qui est inclus :
-- ✅ Site vitrine professionnel (5-10 pages)
-- ✅ Design responsive (mobile, tablette, ordinateur)
-- ✅ Bouton WhatsApp intégré
-- ✅ Formulaire de contact
-- ✅ Intégration Google Maps
-- ✅ Référencement local (SEO)
-- ✅ Nom de domaine offert (1ère année)
-- ✅ Hébergement offert (1ère année)
-- ✅ Formation à l'utilisation
-- ✅ Maintenance incluse (3 mois)
-
-### Pour qui ?
-- Cabinets d'avocats
-- PME et entreprises
-- Particuliers (portfolio, CV en ligne)
-- Associations et ONG
-
-### Délai : 2-3 semaines
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge&logo=google-chrome)](https://bkatech123.github.io/Banza-kalumba-audry/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/audrey-banza)
+[![Email](https://img.shields.io/badge/Email-Send-D14836?style=for-the-badge&logo=gmail)](mailto:banzaaudrey01@gmail.com)
 
 ---
 
-## 2. 🌐 Réseaux & Télécoms
+## 📊 Stats GitHub
 
-Installation et configuration de réseaux informatiques sécurisés.
+<div align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=bkatech123&show_icons=true&theme=radical&count_private=true" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bkatech123&layout=compact&theme=radical" />
+</div>
 
-### Ce qui est inclus :
-- ✅ Étude et conception du réseau
-- ✅ Câblage et infrastructure
-- ✅ Configuration routeurs/switches
-- ✅ Sécurité et pare-feu
-- ✅ Partage de ressources (imprimantes, fichiers)
-- ✅ Accès internet sécurisé
-- ✅ Support technique
-
-### Pour qui ?
-- Bureaux et entreprises
-- Écoles et institutions
-- Cybercafés
-- Particuliers (maison intelligente)
-
-### Délai : Selon la taille du projet
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bkatech123&theme=radical" height="150" />
+</div>
 
 ---
 
-## 3. 🎓 Formation Informatique
+## ️ Stack Technique
 
-Cours pratiques pour maîtriser les outils informatiques essentiels.
+### Réseaux & Infrastructure
+<p align="left">
+  <img src="https://img.shields.io/badge/VSAT-Expert-2563EB?style=flat-square&logo=satellite" />
+  <img src="https://img.shields.io/badge/CCTV-Expert-DC2626?style=flat-square&logo=cctv" />
+  <img src="https://img.shields.io/badge/Cisco_Networks-Advanced-049ED8?style=flat-square&logo=cisco" />
+  <img src="https://img.shields.io/badge/Point_to_Point-Advanced-7C3AED?style=flat-square" />
+</p>
 
-### Modules disponibles :
+### Développement
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML5-Expert-E34F26?style=flat-square&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-Expert-1572B6?style=flat-square&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-Intermediate-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/PHP-Intermediate-777BB4?style=flat-square&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-Intermediate-00758F?style=flat-square&logo=mysql&logoColor=white" />
+</p>
 
-#### Bureautique
-- Microsoft Word (traitement de texte)
-- Microsoft Excel (tableaux, formules)
-- Microsoft PowerPoint (présentations)
-
-#### Programmation Web
-- HTML5 & CSS3
-- JavaScript (bases)
-- Création de sites web
-
-#### Réseaux Informatiques
-- Bases des réseaux
-- Configuration d'équipements
-- Sécurité réseau
-
-### Format des cours :
-- 📍 En présentiel (Kolwezi)
-- 💻 En ligne (à distance)
-- 📚 Supports de cours inclus
-- 🏆 Attestation de fin de formation
-
-### Durée : Selon le module (1 semaine à 3 mois)
+### Systèmes & Outils
+<p align="left">
+  <img src="https://img.shields.io/badge/Linux-Intermediate-FCC624?style=flat-square&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Windows_Server-Advanced-0078D6?style=flat-square&logo=windows" />
+  <img src="https://img.shields.io/badge/XAMPP-Advanced-F36C3D?style=flat-square" />
+  <img src="https://img.shields.io/badge/Excel_Advanced-Expert-217346?style=flat-square&logo=microsoft-excel&logoColor=white" />
+</p>
 
 ---
 
-## 4. 🔧 Maintenance Hardware
+## 💼 Expériences Professionnelles
 
-Dépannage et optimisation de vos équipements informatiques.
-
-### Ce qui est inclus :
-- ✅ Diagnostic complet
-- ✅ Réparation PC et ordinateurs portables
-- ✅ Installation de logiciels
-- ✅ Nettoyage et optimisation
-- ✅ Récupération de données
-- ✅ Conseils d'achat
-- ✅ Installation d'imprimantes et périphériques
-
-### Pour qui ?
-- Particuliers
-- Entreprises
-- Écoles
-- Cybercafés
-
-### Délai : 24h - 72h selon la panne
+| Période | Organisation | Rôle | Technologies |
+|---------|-------------|------|--------------|
+| **Mars 2026** | MICROCOM | Technicien Infrastructure Réseau | VSAT, PtP, Routeurs |
+| **Sept. 2025** | METALKOL RDC | Technicien CCTV & Réseaux | CCTV, Switchs, Câblage |
+| **Mars 2024** | GÉCAMINES | Technicien Support IT | Support, Maintenance |
 
 ---
 
-## 💰 Tarifs (Indicatifs)
+## 🚀 Projets Récents
 
-| Service | Prix de départ |
-|---------|---------------|
-| Site Web Vitrine | 300$ - 800$ |
-| Installation Réseau | Sur devis |
-| Formation Bureautique | 100$ / module |
-| Maintenance PC | 50$ - 150$ |
+### 🔗 [Portfolio Professionnel](https://github.com/bkatech123/Banza-kalumba-audry)
+**HTML5 • CSS3 • JavaScript**
+- Portfolio responsive et moderne
+- [Voir le site live](https://bkatech123.github.io/Banza-kalumba-audry/)
 
-> ⚠️ **Les tarifs varient selon la complexité du projet.** Contactez-nous pour un devis personnalisé.
+### 📦 **Inventory Management System** *(En développement)*
+**PHP • MySQL • Bootstrap**
+- Application web de gestion de stock
+- Tableau de bord analytique
+- *Status: En cours*
 
----
-
-## 📞 Demander un Devis
-
-| Moyen | Contact |
-|-------|---------|
-| 📱 **WhatsApp** | +243 972 374 222 |
-| 📧 **Email** | banzaaudrey01@gmail.com |
-
-**Réponse sous 24h !**
+###  **Network Documentation Lab** *(À venir)*
+**Markdown • Diagrams**
+- Documentation des configurations VSAT, PtP, CCTV
+- Guides pratiques et tutoriels
 
 ---
 
-*[Retour à l'accueil](Accueil)*
+## 📈 Activité GitHub
+
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=bkatech123&theme=react-dark&hide_border=false)
+
+---
+
+## 📫 Me Contacter
+
+<div align="center">
+
+📧 **Email:** [banzaaudrey01@gmail.com](mailto:banzaaudrey01@gmail.com)  
+📍 **Localisation:** Kolwezi, RD Congo  
+ **Fuseau:** UTC-2 (04:31)  
+🗣️ **Langues:** Français 🇫🇷 | Anglais 🇬🇧 (Technique) | Swahili 🇨🇩
+
+</div>
+
+---
+
+<div align="center">
+
+### ⭐ Merci de visiter mon profil ! N'hésite pas à me suivre pour suivre mes projets.
+
+![Visiteurs](https://visitor-badge.laobi.icu/badge?page_id=bkatech123.bkatech123)
+
+</div>
