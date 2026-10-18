@@ -1,72 +1,35 @@
-Welcome to the Banza-kalumba-audrey wiki!
-# ⚡ BKATECH - Solutions Digitales
+# Audrey Banza Kalumba </>
 
-![BKATECH Banner](https://img.shields.io/badge/BKATECH-Solutions%20Digitales-orange?style=for-the-badge)
-
----
-
-## 🇨 Bienvenue sur BKATECH
-
-**BKATECH** est une entreprise de services informatiques basée à **Kolwezi, République Démocratique du Congo**.
-
-Nous accompagnons les professionnels, étudiants et entreprises dans leur transformation digitale avec des solutions adaptées aux réalités africaines.
+**Informaticien Généraliste | Administrateur Systèmes & Réseaux**
+📍 Kolwezi, RD Congo · 📧 banzaaudrey01@gmail.com
+🔗 [Portfolio](https://bkatech123.github.io/Banza-kalumba-audry/) · [LinkedIn](https://linkedin.com/in/audrey-banza)
 
 ---
 
-## 👤 Fondateur
+### 👋 À propos
+Informaticien généraliste formé sur le terrain chez **Microcom**, **Metalkol RDC** et **Gécamines**.
+Je déploie et maintiens des infrastructures critiques (VSAT, CCTV, liaisons PtP),
+des applications web et des outils d'analyse de données, avec une obsession :
+**garantir la continuité et la sécurité des systèmes d'information.**
 
-| | |
-|---|---|
-| **Nom** | Audrey Banza Kalumba |
-| **Formation** | 3ème Licence Informatique |
-| **Filière** | Réseaux et Télécommunications |
-| **Université** | Université de Kolwezi |
-| **Localisation** | Kolwezi, RDC |
+### 🛠️ Compétences
+- **Réseaux & Télécoms :** VSAT, CCTV, liaisons Point à Point (PtP), routeurs & switchs, câblage
+- **Développement Web :** HTML5, CSS3, JavaScript, PHP, MySQL, XAMPP/phpMyAdmin
+- **Systèmes & Support :** administration système, maintenance hardware & software, support utilisateurs
+- **Data & Bureautique :** Excel avancé, analyse de données, tableaux de bord
+- **Langues :** Français (courant) · Anglais (technique) · Swahili (courant)
 
----
+### 💼 Expériences terrain
+| Période | Organisation | Rôle |
+|---|---|---|
+| Mars 2026 | MICROCOM | Technicien Infrastructure Réseau |
+| Sept. 2025 | METALKOL RDC | Technicien CCTV & Réseaux |
+| Mars 2024 | GÉCAMINES | Technicien Support Informatique |
 
-## 🎯 Notre Mission
+### 🚀 Projets
+- **[Banza-kalumba-audry](https://github.com/bkatech123/Banza-kalumba-audry)** — Portfolio professionnel (HTML/CSS/JS)
+- **inventory-app** *(à venir)* — Application web de gestion de stock (PHP/MySQL)
+- **network-lab** *(à venir)* — Configs & documentation réseau (VSAT, PtP, CCTV)
 
-> *"La tech au service de l'Afrique"*
-
-- ✅ Offrir des services informatiques de qualité
-- ✅ Former la jeunesse congolaise aux compétences digitales
-- ✅ Accompagner les entreprises locales dans leur digitalisation
-- ✅ Proposer des solutions adaptées aux réalités de la RDC
-
----
-
-## ️ Nos Services Principaux
-
-| Service | Description |
-|---------|-------------|
-| 💻 **Développement Web** | Sites web professionnels pour avocats, PME, particuliers |
-| 🌐 **Réseaux & Télécoms** | Installation et configuration de réseaux informatiques |
-| 🎓 **Formation Informatique** | Bureautique, programmation, réseaux |
-| 🔧 **Maintenance Hardware** | Dépannage, optimisation, conseils d'achat |
-
----
-
-## 📞 Contactez-nous
-
-| Moyen | Contact |
-|-------|---------|
-| 📧 **Email** | banzaaudrey01@gmail.com |
-| 📱 **WhatsApp** | +243 972 374 222 |
-| 📍 **Localisation** | Kolwezi, République Démocratique du Congo |
-| 🌐 **Portfolio** | [Voir mon site](https://bkatech123.github.io/Banza-kalumba-audrey/) |
-
----
-
-## 🔗 Liens Utiles
-
-- [Nos Services](Services)
-- [Comment Commander](Processus)
-- [Questions Fréquentes](FAQ)
-- [Nos Projets](Portfolio)
-
----
-
-**⚡ BKATECH - Digitalisons ensemble l'avenir de Kolwezi !**
-
-*Dernière mise à jour : 2026*
+### 📫 Contact
+Ouvert aux opportunités IT à Kolwezi et en RDC : **banzaaudrey01@gmail.com**
